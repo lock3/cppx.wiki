@@ -1,3 +1,5 @@
+This page outlines build instructions for the Clang/Cppx llvm frontend. It is a fork of the [lock3/meta](https://github.com/lock3/meta) project. See the meta repo and wiki for more information.
+
 # On Unix-Like Systems
 ## Get the required tools.
 See Getting Started with the LLVM System - Requirements.<br>
@@ -66,3 +68,4 @@ Build Clang/Cppx:<br/>
 * [Clang: Getting Started](https://clang.llvm.org/get_started.html)
 * [LLVM System Requirements](https://llvm.org/docs/GettingStarted.html#requirements)
 * [LLVM CMake Guide](https://www.llvm.org/docs/CMake.html)
+* [Lock3 Meta](https://github.com/lock3/meta)
